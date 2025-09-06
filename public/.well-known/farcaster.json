@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "CryptoPulse",
+    "subtitle": "Built with Zara",
+    "description": "CryptoPulse is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://2d19cc92ce424c03b53e3820985ff597-vcn1.vercel.app",
+    "splashImageUrl": "https://2d19cc92ce424c03b53e3820985ff597-vcn1.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://2d19cc92ce424c03b53e3820985ff597-vcn1.vercel.app/image.png",
+    "tagline": "CryptoPulse",
+    "screenshotUrls": [
+      "https://2d19cc92ce424c03b53e3820985ff597-vcn1.vercel.app/screenshot.png",
+      "https://2d19cc92ce424c03b53e3820985ff597-vcn1.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://2d19cc92ce424c03b53e3820985ff597-vcn1.vercel.app/api/webhook"
+  }
+}
